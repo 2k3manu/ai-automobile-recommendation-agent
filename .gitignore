@@ -1,0 +1,28 @@
+# Environment & Secrets
+.env
+*.env
+!.env.example
+auto_agent/.env
+
+# Python Virtual Environments & Caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# ADK Runtime & Local Databases
+.adk/
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE & OS Artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

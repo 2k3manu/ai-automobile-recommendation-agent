@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: ai-automobile-recommendation-agent
+Version: 0.1.0
+Summary: Multi-agent Indian automobile recommendation and news assistant built with Google ADK and Gemini.
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: google-adk>=1.16.0
+Requires-Dist: pydantic>=2.10.0
+Requires-Dist: python-dotenv>=1.0.1
+Requires-Dist: httpx>=0.28.0
+Requires-Dist: feedparser>=6.0.11
+Requires-Dist: tavily-python>=0.5.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.3.0; extra == "dev"
+Requires-Dist: pytest-asyncio>=0.25.0; extra == "dev"
+Requires-Dist: ruff>=0.8.0; extra == "dev"
