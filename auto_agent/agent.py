@@ -3,12 +3,13 @@
 from __future__ import annotations
 
 from google.adk.agents import LlmAgent
+from google.adk.models.base_llm import BaseLlm
 from google.adk.tools import AgentTool, FunctionTool
 
-from auto_agent.config import settings
 from auto_agent.prompts import build_root_instruction
 from auto_agent.subagents.discovery_agent import create_discovery_agent
 from auto_agent.subagents.news_agent import create_news_agent
+from auto_agent.subagents.search_helper import resolve_llm
 from auto_agent.tools.preference_tools import (
     get_preferences,
     reset_preferences,
@@ -17,11 +18,11 @@ from auto_agent.tools.preference_tools import (
 
 
 def create_root_agent(
-    model: str | None = None,
+    model: str | BaseLlm | None = None,
     enable_google_search: bool | None = None,
 ) -> LlmAgent:
     """Construct the root Hub-and-Spoke Automobile Consultant LlmAgent."""
-    resolved_model = model or settings.gemini_model
+    resolved_model = resolve_llm(model)
     discovery_agent = create_discovery_agent(
         model=resolved_model,
         enable_google_search=enable_google_search,

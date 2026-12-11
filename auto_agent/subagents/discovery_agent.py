@@ -3,10 +3,14 @@
 from __future__ import annotations
 
 from google.adk.agents import LlmAgent
+from google.adk.models.base_llm import BaseLlm
 from google.adk.tools import FunctionTool
 
 from auto_agent.config import settings
-from auto_agent.subagents.search_helper import build_google_search_agent_tool
+from auto_agent.subagents.search_helper import (
+    build_google_search_agent_tool,
+    resolve_llm,
+)
 from auto_agent.tools.vehicle_tools import (
     check_budget_realism,
     compare_vehicles,
@@ -27,11 +31,11 @@ Rules:
 
 
 def create_discovery_agent(
-    model: str | None = None,
+    model: str | BaseLlm | None = None,
     enable_google_search: bool | None = None,
 ) -> LlmAgent:
     """Instantiate the Vehicle Discovery Specialist LlmAgent."""
-    resolved_model = model or settings.gemini_model
+    resolved_model = resolve_llm(model)
     use_search = (
         settings.enable_google_search
         if enable_google_search is None

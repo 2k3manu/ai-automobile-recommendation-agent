@@ -7,11 +7,26 @@ from typing import Any
 import httpx
 from google.adk.agents import LlmAgent
 from google.adk.agents.callback_context import CallbackContext
+from google.adk.models.base_llm import BaseLlm
+from google.adk.models.google_llm import Gemini
 from google.adk.models.llm_response import LlmResponse
 from google.adk.tools import ToolContext, google_search
 from google.adk.tools.google_search_agent_tool import GoogleSearchAgentTool
 from google.genai import types
 from google.genai.errors import APIError
+
+from auto_agent.config import settings
+
+
+def resolve_llm(model: str | BaseLlm | None = None) -> BaseLlm:
+    """Resolve a model name or BaseLlm into a retry-hardened Gemini instance."""
+    if isinstance(model, BaseLlm):
+        return model
+    model_name = (model or settings.gemini_model).strip()
+    return Gemini(
+        model=model_name,
+        retry_options=types.HttpRetryOptions(initial_delay=2.0, attempts=5),
+    )
 
 
 def append_grounding_sources_after_model(
@@ -89,7 +104,7 @@ class SafeGoogleSearchAgentTool(GoogleSearchAgentTool):
 
 
 def build_google_search_agent_tool(
-    model: str,
+    model: str | BaseLlm,
     name: str = "google_search_agent",
 ) -> GoogleSearchAgentTool:
     """Create a single-tool google_search LlmAgent wrapped in SafeGoogleSearchAgentTool."""

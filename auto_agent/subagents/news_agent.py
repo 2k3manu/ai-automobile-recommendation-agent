@@ -6,10 +6,14 @@ from datetime import UTC, datetime
 
 from google.adk.agents import LlmAgent
 from google.adk.agents.readonly_context import ReadonlyContext
+from google.adk.models.base_llm import BaseLlm
 from google.adk.tools import FunctionTool
 
 from auto_agent.config import settings
-from auto_agent.subagents.search_helper import build_google_search_agent_tool
+from auto_agent.subagents.search_helper import (
+    build_google_search_agent_tool,
+    resolve_llm,
+)
 from auto_agent.tools.news_tools import fetch_auto_rss_news, search_tavily_news
 
 
@@ -35,11 +39,11 @@ Workflow & Fallback Rules:
 
 
 def create_news_agent(
-    model: str | None = None,
+    model: str | BaseLlm | None = None,
     enable_google_search: bool | None = None,
 ) -> LlmAgent:
     """Instantiate the Automotive News & Launch Specialist LlmAgent."""
-    resolved_model = model or settings.gemini_model
+    resolved_model = resolve_llm(model)
     use_search = (
         settings.enable_google_search
         if enable_google_search is None

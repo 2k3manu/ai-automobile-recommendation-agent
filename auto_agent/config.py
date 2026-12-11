@@ -67,7 +67,7 @@ def load_settings(reload_env: bool = False) -> Settings:
         project_root=PROJECT_ROOT,
         env_file=ENV_FILE,
         catalog_path=PROJECT_ROOT / "data" / "indian_vehicles.json",
-        gemini_model=(os.getenv("GEMINI_MODEL") or "gemini-2.5-flash").strip(),
+        gemini_model=(os.getenv("GEMINI_MODEL") or "gemini-3.5-flash-lite").strip(),
         enable_google_search=_parse_bool(os.getenv("ENABLE_GOOGLE_SEARCH"), default=True),
         news_max_age_days=max(1, _parse_int(os.getenv("NEWS_MAX_AGE_DAYS"), default=90)),
         http_timeout_seconds=max(1.0, _parse_float(os.getenv("HTTP_TIMEOUT_SECONDS"), default=8.0)),
