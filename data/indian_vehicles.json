@@ -1,0 +1,877 @@
+[
+  {
+    "id": "maruti-swift",
+    "brand": "Maruti Suzuki",
+    "model": "Swift",
+    "category": "hatchback",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 5.84,
+    "ex_showroom_max_lakhs": 8.96,
+    "fuel_types": ["petrol", "cng"],
+    "transmissions": ["5-MT", "5-AMT"],
+    "powertrain_summary": "1.2L 3-cyl Z-Series Petrol (80-82 PS, 112 Nm) / S-CNG",
+    "claimed_mileage_or_range": "24.80-25.75 km/l (Petrol), 35.07 km/kg (CNG)",
+    "dimensions_mm": "3860 x 1735 x 1520 mm (Wheelbase: 2450 mm)",
+    "boot_space_liters": 265,
+    "ncap_rating": null,
+    "key_features": [
+      "6 airbags standard",
+      "9-inch SmartPlay Pro+ touchscreen",
+      "Wireless Android Auto and Apple CarPlay",
+      "Electronic Stability Program (ESP)"
+    ],
+    "pros": [
+      "Class-leading fuel efficiency in petrol and CNG",
+      "Agile dimensions and light steering for city traffic",
+      "Extensive Maruti Suzuki service network and low maintenance"
+    ],
+    "cons": [
+      "Compact 265L boot limits long-trip family luggage",
+      "No official Bharat NCAP star rating published for India spec",
+      "3-cylinder engine lacks high-speed highway punch"
+    ],
+    "best_for_usage": ["city", "mixed"],
+    "source_url": "https://www.marutisuzuki.com/swift",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "tata-punch",
+    "brand": "Tata",
+    "model": "Punch",
+    "category": "compact_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 5.74,
+    "ex_showroom_max_lakhs": 12.61,
+    "fuel_types": ["petrol", "cng"],
+    "transmissions": ["5-MT", "5-AMT", "6-MT (Turbo)"],
+    "powertrain_summary": "1.2L Revotron Petrol (88 PS) / 1.2L Turbo-Petrol (120 PS) / 1.2L iCNG",
+    "claimed_mileage_or_range": "18.80-20.09 km/l (Petrol), 26.99 km/kg (CNG)",
+    "dimensions_mm": "3876 x 1742 x 1615 mm (Wheelbase: 2445 mm)",
+    "boot_space_liters": 366,
+    "ncap_rating": "5-Star Bharat NCAP",
+    "key_features": [
+      "5-Star Bharat NCAP safety rating",
+      "Twin-cylinder iCNG preserves 210L usable boot",
+      "High seating stance and 187 mm ground clearance",
+      "10.25-inch infotainment on higher trims"
+    ],
+    "pros": [
+      "Accessible entry price with 5-Star Bharat NCAP safety",
+      "Clever twin-cylinder CNG packaging keeps boot usable",
+      "Confident ride over broken city roads"
+    ],
+    "cons": [
+      "Naturally aspirated 1.2L petrol feels modest on highways",
+      "AMT shifts feel hesitant compared to torque-converter units",
+      "Rear seat width suits two adults best"
+    ],
+    "best_for_usage": ["city", "mixed", "family"],
+    "source_url": "https://cars.tatamotors.com/punch",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "hyundai-exter",
+    "brand": "Hyundai",
+    "model": "Exter",
+    "category": "compact_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 5.80,
+    "ex_showroom_max_lakhs": 9.68,
+    "fuel_types": ["petrol", "cng"],
+    "transmissions": ["5-MT", "5-AMT"],
+    "powertrain_summary": "1.2L 4-cyl Kappa Petrol (83 PS, 113.8 Nm) / Dual-Cylinder Hy-CNG",
+    "claimed_mileage_or_range": "19.20-19.40 km/l (Petrol), 27.10 km/kg (CNG)",
+    "dimensions_mm": "3815 x 1710 x 1631 mm (Wheelbase: 2450 mm)",
+    "boot_space_liters": 391,
+    "ncap_rating": null,
+    "key_features": [
+      "6 airbags and ESC standard",
+      "391L boot space with available dual-cylinder CNG",
+      "Factory dashcam with dual camera on top trims",
+      "Paddle shifters on AMT variants"
+    ],
+    "pros": [
+      "Refined 4-cylinder petrol engine and smooth AMT tuning",
+      "Generous 391L boot for a sub-4m footprint",
+      "Well-equipped cabin under Rs 10 lakh"
+    ],
+    "cons": [
+      "No official Global NCAP or Bharat NCAP crash rating published",
+      "Narrow cabin width makes 3 adults in back tight",
+      "No turbo-petrol or diesel option"
+    ],
+    "best_for_usage": ["city", "mixed", "family"],
+    "source_url": "https://www.hyundai.com/in/en/find-a-car/exter/highlights",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "tata-nexon",
+    "brand": "Tata",
+    "model": "Nexon",
+    "category": "compact_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 7.89,
+    "ex_showroom_max_lakhs": 17.39,
+    "fuel_types": ["petrol", "diesel", "cng"],
+    "transmissions": ["5-MT", "6-MT", "6-AMT", "7-DCA"],
+    "powertrain_summary": "1.2L Turbo-Petrol (120 PS) / 1.5L Turbo-Diesel (115 PS, 260 Nm) / 1.2L Turbo iCNG",
+    "claimed_mileage_or_range": "17.01-17.44 km/l (Petrol), 23.23-24.08 km/l (Diesel), 24.00 km/kg (CNG)",
+    "dimensions_mm": "3995 x 1804 x 1620 mm (Wheelbase: 2498 mm)",
+    "boot_space_liters": 382,
+    "ncap_rating": "5-Star Bharat NCAP",
+    "key_features": [
+      "5-Star Bharat NCAP rating with 6 airbags and ESP",
+      "360-degree camera and ventilated front seats on upper trims",
+      "208 mm ground clearance and multi-drive modes",
+      "Wide powertrain choice across petrol, diesel, and turbo CNG"
+    ],
+    "pros": [
+      "Top-tier 5-Star Bharat NCAP safety across variants",
+      "Plush suspension absorbs rough roads effortlessly",
+      "Strong diesel torque and multiple automatic options"
+    ],
+    "cons": [
+      "Ergonomics and infotainment touch controls have minor quirks",
+      "Top variants exceed Rs 15 lakh and overlap midsize SUVs",
+      "Rear headroom slopes slightly compared to upright rivals"
+    ],
+    "best_for_usage": ["family", "highway", "mixed", "city"],
+    "source_url": "https://cars.tatamotors.com/nexon",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "hyundai-venue",
+    "brand": "Hyundai",
+    "model": "Venue",
+    "category": "compact_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 7.99,
+    "ex_showroom_max_lakhs": 15.91,
+    "fuel_types": ["petrol", "diesel"],
+    "transmissions": ["5-MT", "6-MT", "6-iMT", "7-DCT"],
+    "powertrain_summary": "1.2L Petrol (83 PS) / 1.0L Turbo-GDi (120 PS) / 1.5L CRDi Diesel (116 PS)",
+    "claimed_mileage_or_range": "17.50 km/l (1.2L Petrol), 18.00-18.30 km/l (Turbo), 23.40 km/l (Diesel)",
+    "dimensions_mm": "3995 x 1800 x 1665 mm (Wheelbase: 2500 mm)",
+    "boot_space_liters": 375,
+    "ncap_rating": "5-Star Bharat NCAP",
+    "key_features": [
+      "5-Star Bharat NCAP safety rating with 6 airbags and ESC",
+      "Available ADAS features and connected car suite",
+      "Quick-shifting 7-speed DCT on 1.0L Turbo-GDi",
+      "Refined 1.5L diesel option for highway users"
+    ],
+    "pros": [
+      "5-Star Bharat NCAP rating paired with Hyundai refinement",
+      "Easy city maneuverability and slick 7-speed DCT",
+      "Strong nationwide Hyundai service network"
+    ],
+    "cons": [
+      "Rear legroom is tighter than midsize SUVs like Creta",
+      "1.2L base petrol feels sluggish when fully loaded",
+      "No factory CNG variant"
+    ],
+    "best_for_usage": ["city", "mixed", "family"],
+    "source_url": "https://www.hyundai.com/in/en/find-a-car/venue/highlights",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "kia-sonet",
+    "brand": "Kia",
+    "model": "Sonet",
+    "category": "compact_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 7.41,
+    "ex_showroom_max_lakhs": 14.10,
+    "fuel_types": ["petrol", "diesel"],
+    "transmissions": ["5-MT", "6-MT", "6-iMT", "7-DCT", "6-AT"],
+    "powertrain_summary": "1.2L Petrol (82 bhp) / 1.0L Turbo-Petrol (118 bhp) / 1.5L Diesel (114 bhp, 250 Nm)",
+    "claimed_mileage_or_range": "18.20-19.40 km/l (Petrol), 18.60-24.10 km/l (Diesel)",
+    "dimensions_mm": "3995 x 1790 x 1642 mm (Wheelbase: 2500 mm)",
+    "boot_space_liters": 385,
+    "ncap_rating": null,
+    "key_features": [
+      "6 airbags and ESC standard",
+      "Segment-rare proper 6-speed torque converter automatic with diesel",
+      "Ventilated front seats, Bose audio, and Level 1 ADAS on top trims",
+      "385L boot capacity"
+    ],
+    "pros": [
+      "Upmarket interior quality and feature-rich trims",
+      "True 6-AT diesel and 7-DCT turbo-petrol options",
+      "Generous 385L boot for a sub-4m SUV"
+    ],
+    "cons": [
+      "India 6-airbag model lacks a Bharat NCAP star rating",
+      "Rear seat space is snug for three adults",
+      "Firm low-speed ride over sharp potholes"
+    ],
+    "best_for_usage": ["city", "mixed", "highway"],
+    "source_url": "https://www.kia.com/in/our-vehicles/sonet/showroom.html",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "mahindra-xuv-3xo",
+    "brand": "Mahindra",
+    "model": "XUV 3XO",
+    "category": "compact_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 7.79,
+    "ex_showroom_max_lakhs": 17.42,
+    "fuel_types": ["petrol", "diesel", "cng"],
+    "transmissions": ["6-MT", "6-AT", "6-AMT (Diesel)"],
+    "powertrain_summary": "1.2L Turbo-Petrol (111/129 PS) / 1.5L Diesel (117 PS, 300 Nm) / 1.2L CNG",
+    "claimed_mileage_or_range": "17.96-20.10 km/l (Petrol), 20.60-21.20 km/l (Diesel)",
+    "dimensions_mm": "3990 x 1821 x 1647 mm (Wheelbase: 2600 mm)",
+    "boot_space_liters": 364,
+    "ncap_rating": "5-Star Bharat NCAP",
+    "key_features": [
+      "5-Star Bharat NCAP rating",
+      "1821 mm width and 2600 mm wheelbase offer class-leading rear cabin width",
+      "Panoramic Skyroof and Level 2 ADAS on top trims",
+      "Smooth AISIN 6-speed torque converter automatic with petrol"
+    ],
+    "pros": [
+      "Widest cabin in sub-4m SUV class with generous rear legroom",
+      "Punchy turbo-petrol and 300 Nm diesel powertrains",
+      "5-Star Bharat NCAP safety rating"
+    ],
+    "cons": [
+      "Real-world turbo-petrol fuel economy drops in heavy traffic",
+      "364L boot is slightly shallower than Venue/Sonet despite redesign",
+      "Diesel automatic uses AMT rather than torque converter"
+    ],
+    "best_for_usage": ["family", "highway", "mixed"],
+    "source_url": "https://auto.mahindra.com/suv/xuv-3xo",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "maruti-brezza",
+    "brand": "Maruti Suzuki",
+    "model": "Brezza",
+    "category": "compact_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 7.40,
+    "ex_showroom_max_lakhs": 13.76,
+    "fuel_types": ["petrol", "cng"],
+    "transmissions": ["5-MT", "6-MT", "6-AT"],
+    "powertrain_summary": "1.5L K15C Smart Hybrid Petrol (102 PS) / 1.0L Turbo-Petrol / S-CNG",
+    "claimed_mileage_or_range": "19.80-20.15 km/l (Petrol), 25.51 km/kg (CNG)",
+    "dimensions_mm": "3995 x 1790 x 1685 mm (Wheelbase: 2500 mm)",
+    "boot_space_liters": 328,
+    "ncap_rating": "5-Star Bharat NCAP",
+    "key_features": [
+      "5-Star Bharat NCAP rating with 6 airbags standard",
+      "6-speed torque converter automatic with paddle shifters",
+      "Head-up display and 360-degree camera on top trims",
+      "Practical upright cabin visibility"
+    ],
+    "pros": [
+      "Reliable, low-maintenance Maruti Suzuki ownership with 5-Star BNCAP",
+      "Smooth 6-AT city drivability and proven 1.5L engine",
+      "Comfortable rear headroom and upright seating"
+    ],
+    "cons": [
+      "328L boot trails rivals like Nexon and Sonet",
+      "No diesel option available",
+      "Interior plastics feel utilitarian compared to Kia/Hyundai"
+    ],
+    "best_for_usage": ["city", "family", "mixed"],
+    "source_url": "https://www.marutisuzuki.com/brezza",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "hyundai-creta",
+    "brand": "Hyundai",
+    "model": "Creta",
+    "category": "midsize_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 10.90,
+    "ex_showroom_max_lakhs": 20.46,
+    "fuel_types": ["petrol", "diesel"],
+    "transmissions": ["6-MT", "IVT", "6-AT", "7-DCT"],
+    "powertrain_summary": "1.5L MPi Petrol (115 PS) / 1.5L Turbo-GDi (160 PS) / 1.5L CRDi Diesel (116 PS)",
+    "claimed_mileage_or_range": "17.40-18.40 km/l (Petrol), 21.80 km/l (Diesel)",
+    "dimensions_mm": "4330 x 1790 x 1635 mm (Wheelbase: 2610 mm)",
+    "boot_space_liters": 433,
+    "ncap_rating": null,
+    "key_features": [
+      "Dual 10.25-inch integrated screens and Bose sound system",
+      "Panoramic sunroof, ventilated seats, and Level 2 ADAS on higher trims",
+      "6 airbags, 4-wheel disc brakes, and ESC standard",
+      "Wide choice of IVT, 7-DCT, and diesel 6-AT transmissions"
+    ],
+    "pros": [
+      "Benchmark ride comfort, cabin refinement, and rear-seat space for 5",
+      "Broadest automatic transmission lineup in the segment",
+      "Strong resale value and dense Hyundai service network"
+    ],
+    "cons": [
+      "Current facelifted model has no official Bharat NCAP crash rating yet (older 2022 dual-airbag model scored 3-Star Global NCAP)",
+      "Top SX(O) and N Line trims slightly exceed Rs 20 lakh ex-showroom",
+      "1.5L naturally aspirated petrol is tuned for calm cruising rather than urgency"
+    ],
+    "best_for_usage": ["family", "highway", "city", "mixed"],
+    "source_url": "https://www.hyundai.com/in/en/find-a-car/creta/highlights",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "kia-seltos",
+    "brand": "Kia",
+    "model": "Seltos",
+    "category": "midsize_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 10.99,
+    "ex_showroom_max_lakhs": 21.56,
+    "fuel_types": ["petrol", "diesel"],
+    "transmissions": ["6-MT", "6-iMT", "IVT", "6-AT", "7-DCT"],
+    "powertrain_summary": "1.5L NA Petrol (113 bhp) / 1.5L Turbo-Petrol (158 bhp) / 1.5L Diesel (114 bhp, 250 Nm)",
+    "claimed_mileage_or_range": "17.00-17.90 km/l (Petrol), 19.10-20.70 km/l (Diesel)",
+    "dimensions_mm": "4460 x 1830 x 1635 mm (Wheelbase: 2690 mm)",
+    "boot_space_liters": 447,
+    "ncap_rating": "5-Star Bharat NCAP",
+    "key_features": [
+      "5-Star Bharat NCAP safety rating on K3 platform",
+      "447L boot space and stretched 2690 mm wheelbase",
+      "Level 2 ADAS, panoramic sunroof, and dual-zone climate control",
+      "Ventilated seats and 360-degree camera on upper variants"
+    ],
+    "pros": [
+      "Verified 5-Star Bharat NCAP safety rating gives clear edge over unrated rivals",
+      "Larger dimensions, longer 2690 mm wheelbase, and bigger 447L boot than Creta",
+      "Sharp interior styling with 158 bhp turbo-petrol performance"
+    ],
+    "cons": [
+      "Suspension is slightly firmer than Hyundai Creta over broken roads",
+      "Top GTX / X-Line variants exceed Rs 20 lakh ex-showroom",
+      "Kia dealership footprint in smaller towns is narrower than Hyundai"
+    ],
+    "best_for_usage": ["family", "highway", "mixed"],
+    "source_url": "https://www.kia.com/in/our-vehicles/seltos/specs.html",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "maruti-grand-vitara",
+    "brand": "Maruti Suzuki",
+    "model": "Grand Vitara",
+    "category": "midsize_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 10.76,
+    "ex_showroom_max_lakhs": 19.77,
+    "fuel_types": ["petrol", "hybrid", "cng"],
+    "transmissions": ["5-MT", "6-AT", "e-CVT (Strong Hybrid)"],
+    "powertrain_summary": "1.5L Smart Hybrid Petrol (103 PS) / 1.5L Strong Hybrid (116 PS) / S-CNG",
+    "claimed_mileage_or_range": "20.58-21.11 km/l (Mild Hybrid), 27.97 km/l (Strong Hybrid), 26.60 km/kg (CNG)",
+    "dimensions_mm": "4345 x 1795 x 1645 mm (Wheelbase: 2600 mm)",
+    "boot_space_liters": 373,
+    "ncap_rating": null,
+    "key_features": [
+      "Strong hybrid delivers 27.97 km/l ARAI fuel economy",
+      "Available AllGrip AWD on mild-hybrid manual",
+      "Panoramic sunroof, ventilated front seats, and 360-degree camera",
+      "6 airbags and ESP standard"
+    ],
+    "pros": [
+      "Exceptional 27.97 km/l strong-hybrid running efficiency",
+      "All trims sit under Rs 20 lakh ex-showroom",
+      "Comfortable ride quality and Nexa service support"
+    ],
+    "cons": [
+      "No official Global NCAP or Bharat NCAP star rating published",
+      "Strong hybrid battery shrinks boot space below the 373L mild-hybrid figure",
+      "No turbo-petrol or diesel engine for spirited highway driving"
+    ],
+    "best_for_usage": ["family", "city", "highway", "mixed"],
+    "source_url": "https://www.nexaexperience.com/grand-vitara",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "toyota-hyryder",
+    "brand": "Toyota",
+    "model": "Urban Cruiser Hyryder",
+    "category": "midsize_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 11.14,
+    "ex_showroom_max_lakhs": 20.31,
+    "fuel_types": ["petrol", "hybrid", "cng"],
+    "transmissions": ["5-MT", "6-AT", "e-CVT (Strong Hybrid)"],
+    "powertrain_summary": "1.5L Neo Drive Mild-Hybrid / 1.5L TNGA Strong Hybrid (116 PS) / S-CNG",
+    "claimed_mileage_or_range": "21.12 km/l (Neo Drive), 27.97 km/l (Strong Hybrid), 26.60 km/kg (CNG)",
+    "dimensions_mm": "4365 x 1795 x 1645 mm (Wheelbase: 2600 mm)",
+    "boot_space_liters": 373,
+    "ncap_rating": null,
+    "key_features": [
+      "Self-charging Strong Hybrid e-Drive system",
+      "Head-up display, panoramic sunroof, and ventilated seats",
+      "6 airbags, VSC, and all-wheel disc brakes on upper trims",
+      "Toyota standard warranty and hybrid battery coverage"
+    ],
+    "pros": [
+      "Segment-best 27.97 km/l efficiency in strong hybrid trims",
+      "Toyota reliability perception and strong warranty support",
+      "Pliant ride over urban speed breakers and bad patches"
+    ],
+    "cons": [
+      "No official Global NCAP or Bharat NCAP star rating published",
+      "Strong hybrid boot capacity is reduced compared to 373L mild-hybrid",
+      "Modest outright acceleration compared to 1.5L turbo-petrol rivals"
+    ],
+    "best_for_usage": ["city", "family", "mixed"],
+    "source_url": "https://www.toyotabharat.com/showroom/urbancruiser-hyryder/",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "honda-elevate",
+    "brand": "Honda",
+    "model": "Elevate",
+    "category": "midsize_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 11.90,
+    "ex_showroom_max_lakhs": 18.50,
+    "fuel_types": ["petrol"],
+    "transmissions": ["6-MT", "CVT"],
+    "powertrain_summary": "1.5L i-VTEC Naturally Aspirated Petrol (121 PS, 145 Nm)",
+    "claimed_mileage_or_range": "15.31 km/l (MT), 16.61 km/l (CVT)",
+    "dimensions_mm": "4312 x 1790 x 1650 mm (Wheelbase: 2650 mm)",
+    "boot_space_liters": 458,
+    "ncap_rating": null,
+    "key_features": [
+      "Large 458L boot and 220 mm ground clearance",
+      "Honda SENSING ADAS suite and 6 airbags",
+      "Spacious rear seat with 2650 mm wheelbase",
+      "Clean, practical cabin ergonomics"
+    ],
+    "pros": [
+      "Largest ICE boot in its direct class at 458 litres plus 220 mm ground clearance",
+      "All variants sit comfortably under Rs 19 lakh ex-showroom",
+      "Refined, reliable 1.5L i-VTEC engine"
+    ],
+    "cons": [
+      "No official Global NCAP or Bharat NCAP crash rating published",
+      "No diesel, hybrid, turbo-petrol, or panoramic sunroof option",
+      "Road and engine noise audible under hard acceleration"
+    ],
+    "best_for_usage": ["family", "city", "highway"],
+    "source_url": "https://www.hondacarindia.com/new-elevate",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "mahindra-scorpio-n",
+    "brand": "Mahindra",
+    "model": "Scorpio-N",
+    "category": "three_row_suv",
+    "seating_capacity": [6, 7],
+    "ex_showroom_min_lakhs": 13.69,
+    "ex_showroom_max_lakhs": 25.49,
+    "fuel_types": ["petrol", "diesel"],
+    "transmissions": ["6-MT", "6-AT"],
+    "powertrain_summary": "2.0L Turbo-Petrol (200 PS, 380 Nm) / 2.2L mHawk Diesel (132-175 PS, up to 400 Nm)",
+    "claimed_mileage_or_range": "12.12-13.00 km/l (Petrol), 15.40-15.94 km/l (Diesel)",
+    "dimensions_mm": "4662 x 1917 x 1857 mm (Wheelbase: 2750 mm)",
+    "boot_space_liters": null,
+    "ncap_rating": "5-Star Global NCAP (Adult)",
+    "key_features": [
+      "5-Star Global NCAP Adult Occupant safety rating",
+      "Body-on-frame toughness with available 4XPLOR 4WD",
+      "Commanding road presence and 6/7-seater layouts",
+      "Sony 12-speaker audio and dual-zone climate on top trims"
+    ],
+    "pros": [
+      "Tough ladder-frame chassis built for bad roads and touring",
+      "Potent 400 Nm diesel and 200 PS petrol engines",
+      "5-Star Global NCAP rating"
+    ],
+    "cons": [
+      "Minimal unmeasured boot space with all 3 rows upright (460L requires folding 3rd row)",
+      "Third row suits children or short trips only",
+      "Body roll and thirsty petrol fuel economy in city driving"
+    ],
+    "best_for_usage": ["highway", "family", "mixed"],
+    "source_url": "https://auto.mahindra.com/suv/scorpio-n",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "mahindra-xuv700",
+    "brand": "Mahindra",
+    "model": "XUV700",
+    "category": "three_row_suv",
+    "seating_capacity": [5, 7],
+    "ex_showroom_min_lakhs": 13.66,
+    "ex_showroom_max_lakhs": 26.57,
+    "fuel_types": ["petrol", "diesel"],
+    "transmissions": ["6-MT", "6-AT"],
+    "powertrain_summary": "2.0L Turbo-Petrol (200 PS, 380 Nm) / 2.2L mHawk Diesel (155-185 PS, up to 450 Nm)",
+    "claimed_mileage_or_range": "13.00-15.00 km/l (Petrol), 16.57-17.00 km/l (Diesel)",
+    "dimensions_mm": "4695 x 1890 x 1755 mm (Wheelbase: 2750 mm)",
+    "boot_space_liters": 240,
+    "ncap_rating": "5-Star Global NCAP",
+    "key_features": [
+      "5-Star Global NCAP safety rating with Level 2 ADAS",
+      "Dual 10.25-inch panoramic displays and Skyroof",
+      "Available 5-seater and 7-seater configurations",
+      "Optional AWD on top diesel automatic trims"
+    ],
+    "pros": [
+      "Car-like monocoque handling paired with 185-200 PS performance",
+      "5-Star Global NCAP rating and comprehensive ADAS suite",
+      "Spacious 5-seater and occasional 7-seater versatility"
+    ],
+    "cons": [
+      "240L boot space with all 3 rows up is tight for 7-person luggage",
+      "Petrol automatic fuel consumption is high in stop-go traffic",
+      "Longer variants with ADAS/AWD sit well above Rs 22 lakh"
+    ],
+    "best_for_usage": ["highway", "family", "mixed"],
+    "source_url": "https://auto.mahindra.com/suv/xuv700",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "maruti-ertiga",
+    "brand": "Maruti Suzuki",
+    "model": "Ertiga",
+    "category": "muv",
+    "seating_capacity": [7],
+    "ex_showroom_min_lakhs": 8.95,
+    "ex_showroom_max_lakhs": 13.19,
+    "fuel_types": ["petrol", "cng"],
+    "transmissions": ["5-MT", "6-AT"],
+    "powertrain_summary": "1.5L K15C Smart Hybrid Petrol (102 PS, 139 Nm) / S-CNG",
+    "claimed_mileage_or_range": "20.30-20.51 km/l (Petrol), 26.11 km/kg (CNG)",
+    "dimensions_mm": "4435 x 1735 x 1690 mm (Wheelbase: 2740 mm)",
+    "boot_space_liters": 209,
+    "ncap_rating": "1-Star Global NCAP (legacy protocol)",
+    "key_features": [
+      "True 7-seater MUV under Rs 13.5 lakh",
+      "Smooth 6-speed torque converter automatic option",
+      "Roof-mounted rear AC vents for 2nd and 3rd rows",
+      "Factory S-CNG option for low running costs"
+    ],
+    "pros": [
+      "Unmatched 7-seater practicality and running economy under Rs 13 lakh",
+      "Usable adult-friendly third row relative to price",
+      "Low ownership cost and strong resale value"
+    ],
+    "cons": [
+      "Legacy 1-Star Global NCAP crash test score lags modern 5-star rivals",
+      "209L boot with all 3 rows up is modest",
+      "Modest 102 PS output when loaded with 7 passengers"
+    ],
+    "best_for_usage": ["family", "city", "commercial", "mixed"],
+    "source_url": "https://www.marutisuzuki.com/ertiga",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "kia-carens",
+    "brand": "Kia",
+    "model": "Carens",
+    "category": "muv",
+    "seating_capacity": [6, 7],
+    "ex_showroom_min_lakhs": 11.39,
+    "ex_showroom_max_lakhs": 21.79,
+    "fuel_types": ["petrol", "diesel"],
+    "transmissions": ["6-MT", "6-iMT", "7-DCT", "6-AT"],
+    "powertrain_summary": "1.5L NA Petrol (113 bhp) / 1.5L Turbo-Petrol / 1.5L Diesel (113 bhp, 250 Nm)",
+    "claimed_mileage_or_range": "15.70-16.20 km/l (Petrol), 21.30 km/l (Diesel)",
+    "dimensions_mm": "4540 x 1800 x 1708 mm (Wheelbase: 2780 mm)",
+    "boot_space_liters": 216,
+    "ncap_rating": "3-Star Global NCAP (Adult) / 5-Star (Child)",
+    "key_features": [
+      "Long 2780 mm wheelbase enables genuine adult 3rd-row legroom",
+      "6 airbags, ESC, and all-wheel disc brakes standard",
+      "One-touch electric tumble 2nd-row seat",
+      "6-seater captain seat and 7-seater bench options"
+    ],
+    "pros": [
+      "Best-in-segment 3rd-row comfort under Rs 20 lakh",
+      "Refined cabin, plush ride, and versatile petrol/diesel automatics",
+      "216L usable boot behind the 3rd row"
+    ],
+    "cons": [
+      "3-Star Global NCAP adult safety score with unstable bodyshell note",
+      "Top trims approach Rs 22 lakh ex-showroom",
+      "MUV styling appeals less to buyers wanting rugged SUV stance"
+    ],
+    "best_for_usage": ["family", "highway", "mixed"],
+    "source_url": "https://www.kia.com/in/our-vehicles/carens/specs.html",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "toyota-innova-hycross",
+    "brand": "Toyota",
+    "model": "Innova Hycross",
+    "category": "muv",
+    "seating_capacity": [7, 8],
+    "ex_showroom_min_lakhs": 19.59,
+    "ex_showroom_max_lakhs": 31.99,
+    "fuel_types": ["petrol", "hybrid"],
+    "transmissions": ["CVT", "e-CVT (Strong Hybrid)"],
+    "powertrain_summary": "2.0L TNGA Petrol / 2.0L 5th-Gen Strong Hybrid (184-197 PS combined)",
+    "claimed_mileage_or_range": "16.13 km/l (Petrol), 23.24 km/l (Strong Hybrid)",
+    "dimensions_mm": "4755 x 1850 x 1790 mm (Wheelbase: 2850 mm)",
+    "boot_space_liters": 300,
+    "ncap_rating": null,
+    "key_features": [
+      "Monocoque TNGA-C platform with 2850 mm wheelbase",
+      "Strong Hybrid delivers 23.24 km/l in a full-size 7/8-seater",
+      "Powered Ottoman seats and Toyota Safety Sense ADAS on top trims",
+      "300L boot with all 3 rows up (expands to 991L)"
+    ],
+    "pros": [
+      "Benchmark highway comfort, cabin space, and hybrid fuel economy for 7-8 occupants",
+      "Usable 300L boot even with third row raised",
+      "Strong Toyota reliability and resale value"
+    ],
+    "cons": [
+      "No official Global NCAP or Bharat NCAP star rating published",
+      "Strong hybrid variants start well above Rs 25 lakh ex-showroom",
+      "Long waiting periods on popular hybrid trims"
+    ],
+    "best_for_usage": ["family", "highway", "commercial"],
+    "source_url": "https://www.toyotabharat.com/showroom/innova-hycross-v2/",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "honda-city",
+    "brand": "Honda",
+    "model": "City",
+    "category": "sedan",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 11.99,
+    "ex_showroom_max_lakhs": 21.35,
+    "fuel_types": ["petrol", "hybrid"],
+    "transmissions": ["6-MT", "CVT", "e-CVT (e:HEV Hybrid)"],
+    "powertrain_summary": "1.5L i-VTEC Petrol (121 PS) / 1.5L e:HEV Strong Hybrid",
+    "claimed_mileage_or_range": "17.77-18.40 km/l (Petrol), 27.26 km/l (e:HEV Hybrid)",
+    "dimensions_mm": "4583 x 1748 x 1489 mm (Wheelbase: 2600 mm)",
+    "boot_space_liters": 506,
+    "ncap_rating": "5-Star ASEAN NCAP",
+    "key_features": [
+      "Massive 506L sedan boot (petrol variants)",
+      "Honda SENSING ADAS available on both petrol and e:HEV trims",
+      "27.26 km/l claimed efficiency on e:HEV Strong Hybrid",
+      "Plush rear legroom and serene highway ride"
+    ],
+    "pros": [
+      "Exceptional rear-seat comfort and refined 1.5L powertrain",
+      "Huge 506L boot swallows family luggage easily",
+      "e:HEV hybrid delivers extraordinary city and highway efficiency"
+    ],
+    "cons": [
+      "Lower 165 mm sedan ground clearance demands care over tall speed breakers",
+      "e:HEV hybrid sits close to Rs 20-21 lakh and trims boot space",
+      "Lacks ventilated seats compared to midsize SUVs"
+    ],
+    "best_for_usage": ["family", "city", "highway"],
+    "source_url": "https://www.hondacarindia.com/honda-city-ehev",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "tata-punch-ev",
+    "brand": "Tata",
+    "model": "Punch.ev",
+    "category": "ev_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 9.79,
+    "ex_showroom_max_lakhs": 13.84,
+    "fuel_types": ["electric"],
+    "transmissions": ["Single-Speed Automatic"],
+    "powertrain_summary": "acti.ev Platform, 25-40 kWh LFP Battery Packs (up to 127 bhp, 190 Nm)",
+    "claimed_mileage_or_range": "315-468 km (ARAI certified depending on battery)",
+    "dimensions_mm": "3880 x 1742 x 1633 mm (Wheelbase: 2445 mm)",
+    "boot_space_liters": 366,
+    "ncap_rating": "5-Star Bharat NCAP",
+    "key_features": [
+      "5-Star Bharat NCAP rating (highest tier adult & child scores)",
+      "366L rear boot plus 14L frunk",
+      "Ventilated front seats, 360-degree camera, and electronic parking brake",
+      "DC fast charging (10-80% in ~56 mins)"
+    ],
+    "pros": [
+      "Most affordable 5-Star Bharat NCAP electric SUV in India",
+      "Zero compromises on boot space compared to petrol Punch",
+      "Loaded with features and easy city dimensions"
+    ],
+    "cons": [
+      "Compact rear cabin suits 4 adults rather than 5 broad adults",
+      "Real-world range on entry battery is ~220-240 km",
+      "Tata EV software/charging experience can vary by station"
+    ],
+    "best_for_usage": ["city", "mixed"],
+    "source_url": "https://ev.tatamotors.com",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "tata-nexon-ev",
+    "brand": "Tata",
+    "model": "Nexon.ev",
+    "category": "ev_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 12.49,
+    "ex_showroom_max_lakhs": 17.99,
+    "fuel_types": ["electric"],
+    "transmissions": ["Single-Speed Automatic"],
+    "powertrain_summary": "30 kWh / 45 kWh Battery Packs (up to 143 bhp, 215 Nm)",
+    "claimed_mileage_or_range": "325-489 km (ARAI certified depending on battery)",
+    "dimensions_mm": "3993 x 1811 x 1606 mm (Wheelbase: 2498 mm)",
+    "boot_space_liters": 350,
+    "ncap_rating": "5-Star Bharat NCAP",
+    "key_features": [
+      "5-Star Bharat NCAP safety rating with 6 airbags standard",
+      "45 kWh pack enables realistic ~350+ km highway trips",
+      "12.3-inch touchscreen, V2V/V2L charging, and panoramic sunroof on 45 trims",
+      "Multi-mode regenerative braking via paddle shifters"
+    ],
+    "pros": [
+      "Strong value across Rs 12.49-17.99 lakh with 5-Star Bharat NCAP rating",
+      "45 kWh battery eliminates range anxiety for intercity drives",
+      "Pliant ride and punchy instant EV torque"
+    ],
+    "cons": [
+      "Raised floor slightly limits under-thigh support for tall rear passengers",
+      "350L boot is smaller than Curvv.ev and Windsor EV",
+      "DC fast-charging speeds trail newer 800V/higher-kW rivals"
+    ],
+    "best_for_usage": ["city", "family", "mixed"],
+    "source_url": "https://ev.tatamotors.com",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "tata-curvv-ev",
+    "brand": "Tata",
+    "model": "Curvv.ev",
+    "category": "ev_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 14.14,
+    "ex_showroom_max_lakhs": 19.79,
+    "fuel_types": ["electric"],
+    "transmissions": ["Single-Speed Automatic"],
+    "powertrain_summary": "45 kWh / 55 kWh LFP Battery Packs (165 bhp, 215 Nm)",
+    "claimed_mileage_or_range": "430-502 km (ARAI certified depending on battery)",
+    "dimensions_mm": "4310 x 1810 x 1637 mm (Wheelbase: 2560 mm)",
+    "boot_space_liters": 500,
+    "ncap_rating": "5-Star Bharat NCAP",
+    "key_features": [
+      "5-Star Bharat NCAP safety rating",
+      "Large 500L boot plus frunk storage",
+      "55 kWh battery supports genuine intercity touring under Rs 20 lakh",
+      "Level 2 ADAS, powered tailgate, and panoramic sunroof"
+    ],
+    "pros": [
+      "Entire lineup fits under Rs 20 lakh with up to 502 km ARAI range",
+      "Massive 500L family boot and 5-Star Bharat NCAP rating",
+      "Quick performance and rich ADAS tech"
+    ],
+    "cons": [
+      "Sloping coupe roofline reduces rear headroom for taller passengers",
+      "Rear three-quarter visibility is narrow due to coupe styling",
+      "Cabin floor sits high due to battery packaging"
+    ],
+    "best_for_usage": ["family", "highway", "mixed"],
+    "source_url": "https://ev.tatamotors.com",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "hyundai-creta-electric",
+    "brand": "Hyundai",
+    "model": "Creta Electric",
+    "category": "ev_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 18.02,
+    "ex_showroom_max_lakhs": 25.22,
+    "fuel_types": ["electric"],
+    "transmissions": ["Single-Speed Automatic"],
+    "powertrain_summary": "42 kWh / 51.4 kWh Battery Packs (up to 169 PS, 255 Nm)",
+    "claimed_mileage_or_range": "390-510 km (ARAI certified depending on battery)",
+    "dimensions_mm": "4340 x 1790 x 1655 mm (Wheelbase: 2610 mm)",
+    "boot_space_liters": 433,
+    "ncap_rating": null,
+    "key_features": [
+      "433L boot plus 22L frunk with familiar spacious Creta cabin",
+      "V2L (Vehicle-to-Load) interior/exterior power outlet and Level 2 ADAS",
+      "Active air flaps, panoramic sunroof, and boss mode rear seat",
+      "Available BaaS option lowers upfront entry cost"
+    ],
+    "pros": [
+      "Familiar, spacious Creta ergonomics with flat-floor refinement",
+      "Entry 42 kWh variants fit just under Rs 20 lakh ex-showroom",
+      "Strong Hyundai dealership and charging ecosystem support"
+    ],
+    "cons": [
+      "No official Global NCAP or Bharat NCAP star rating published yet",
+      "51.4 kWh Long Range variants exceed Rs 20 lakh ex-showroom",
+      "Higher cost per kWh than Tata Curvv.ev and MG Windsor EV"
+    ],
+    "best_for_usage": ["family", "city", "highway"],
+    "source_url": "https://www.hyundai.com/in/en/find-a-car/creta-electric/highlights",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "mg-windsor-ev",
+    "brand": "MG",
+    "model": "Windsor EV",
+    "category": "ev_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 14.70,
+    "ex_showroom_max_lakhs": 20.18,
+    "fuel_types": ["electric"],
+    "transmissions": ["Single-Speed Automatic"],
+    "powertrain_summary": "38 kWh / 52.9 kWh Battery Packs (136 PS, 200 Nm)",
+    "claimed_mileage_or_range": "331-449 km (certified depending on battery)",
+    "dimensions_mm": "4295 x 1850 x 1677 mm (Wheelbase: 2700 mm)",
+    "boot_space_liters": 579,
+    "ncap_rating": null,
+    "key_features": [
+      "135-degree reclining Aero Lounge rear seats with 2700 mm wheelbase",
+      "579L-604L class-leading boot capacity",
+      "15.6-inch GrandView touchscreen and infinity panoramic glass roof",
+      "Level 2 ADAS available on Pro variants"
+    ],
+    "pros": [
+      "Best rear-seat legroom and 579L+ boot space under Rs 20 lakh",
+      "Strong value-for-money EV packaging for families",
+      "52.9 kWh Pro trim expands real-world highway usability"
+    ],
+    "cons": [
+      "No official Global NCAP or Bharat NCAP crash rating published",
+      "Touchscreen-heavy controls lack physical AC buttons",
+      "MPV-crossover styling looks less traditional SUV than Creta Electric or ZS EV"
+    ],
+    "best_for_usage": ["family", "city", "mixed"],
+    "source_url": "https://www.mgmotor.co.in/vehicles/windsor-ev",
+    "last_verified": "2026-12-11"
+  },
+  {
+    "id": "mg-zs-ev",
+    "brand": "MG",
+    "model": "ZS EV",
+    "category": "ev_suv",
+    "seating_capacity": [5],
+    "ex_showroom_min_lakhs": 17.99,
+    "ex_showroom_max_lakhs": 20.75,
+    "fuel_types": ["electric"],
+    "transmissions": ["Single-Speed Automatic"],
+    "powertrain_summary": "50.3 kWh Prismatic Battery Pack (177 PS, 280 Nm)",
+    "claimed_mileage_or_range": "461 km (certified)",
+    "dimensions_mm": "4323 x 1809 x 1649 mm (Wheelbase: 2585 mm)",
+    "boot_space_liters": 448,
+    "ncap_rating": "5-Star Euro NCAP",
+    "key_features": [
+      "5-Star Euro NCAP safety rating (international benchmarked platform)",
+      "Punchy 177 PS / 280 Nm motor with 461 km claimed range",
+      "Panoramic Skyroof, 360-degree camera, and Level 2 ADAS on top trim",
+      "448L practical SUV boot"
+    ],
+    "pros": [
+      "Proven global EV reliability with strong 177 PS highway performance",
+      "Traditional upright SUV proportions with 5-Star Euro NCAP pedigree",
+      "Most trims sit under Rs 20 lakh ex-showroom"
+    ],
+    "cons": [
+      "Platform feels older inside than newer MG Windsor EV and Creta Electric",
+      "Rear seat cushion sits slightly low",
+      "Rated under Euro NCAP rather than India Bharat NCAP"
+    ],
+    "best_for_usage": ["family", "city", "highway"],
+    "source_url": "https://www.mgmotor.co.in/purchase/zs-ev",
+    "last_verified": "2026-12-11"
+  }
+]
