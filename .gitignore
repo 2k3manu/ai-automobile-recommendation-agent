@@ -4,10 +4,13 @@
 !.env.example
 auto_agent/.env
 
-# Python Virtual Environments & Caches
+# Python Virtual Environments, Packaging & Caches
 .venv/
 venv/
 env/
+*.egg-info/
+build/
+dist/
 __pycache__/
 *.py[cod]
 *$py.class
