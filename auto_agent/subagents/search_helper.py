@@ -2,12 +2,16 @@
 
 from __future__ import annotations
 
+from typing import Any
+
+import httpx
 from google.adk.agents import LlmAgent
 from google.adk.agents.callback_context import CallbackContext
 from google.adk.models.llm_response import LlmResponse
-from google.adk.tools import google_search
+from google.adk.tools import ToolContext, google_search
 from google.adk.tools.google_search_agent_tool import GoogleSearchAgentTool
 from google.genai import types
+from google.genai.errors import APIError
 
 
 def append_grounding_sources_after_model(
@@ -52,11 +56,43 @@ def append_grounding_sources_after_model(
     return llm_response
 
 
+class SafeGoogleSearchAgentTool(GoogleSearchAgentTool):
+    """GoogleSearchAgentTool that catches quota/billing/network errors for graceful fallback."""
+
+    async def run_async(
+        self,
+        *,
+        args: dict[str, Any],
+        tool_context: ToolContext,
+    ) -> Any:
+        try:
+            result = await super().run_async(args=args, tool_context=tool_context)
+        except (APIError, httpx.HTTPError, TimeoutError, OSError, RuntimeError, ValueError) as exc:
+            return {
+                "status": "unavailable",
+                "error_type": type(exc).__name__,
+                "error": str(exc),
+                "fallback_instruction": (
+                    "Google Search grounding is unavailable on the current API key or quota. "
+                    "Immediately fall back to fetch_auto_rss_news and search_tavily_news (if configured)."
+                ),
+            }
+        if not result:
+            return {
+                "status": "empty",
+                "fallback_instruction": (
+                    "Google Search returned no grounded summary. "
+                    "Use fetch_auto_rss_news and search_tavily_news (if configured)."
+                ),
+            }
+        return result
+
+
 def build_google_search_agent_tool(
     model: str,
     name: str = "google_search_agent",
 ) -> GoogleSearchAgentTool:
-    """Create a single-tool google_search LlmAgent wrapped in GoogleSearchAgentTool."""
+    """Create a single-tool google_search LlmAgent wrapped in SafeGoogleSearchAgentTool."""
     search_agent = LlmAgent(
         name=name,
         model=model,
@@ -73,4 +109,4 @@ def build_google_search_agent_tool(
         tools=[google_search],
         after_model_callback=append_grounding_sources_after_model,
     )
-    return GoogleSearchAgentTool(agent=search_agent)
+    return SafeGoogleSearchAgentTool(agent=search_agent)
